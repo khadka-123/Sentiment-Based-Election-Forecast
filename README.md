@@ -98,10 +98,10 @@ App will run on:
 - Output stored in MongoDB
 - Visualization via React
 
-## Deployment
-
-- Frontend deployed on Vercel
-- Backend deployed on Vercel using vercel serverless functions
+## 🖼️ Project Screenshot
+![dashboard](images/dashboard.png)
+![party.specific](images/party.specific.png)
+![party.specific.cont](images/party.specific.cont.png)
 
 ## Contributing
 
